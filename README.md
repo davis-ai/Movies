@@ -7,3 +7,7 @@ The data stored will be used to recommend movies to users based on their prefere
 
 # How it works
 1. 
+
+
+> Tags!
+> `#Data` `#Data engineering` `#Web scrapper`
