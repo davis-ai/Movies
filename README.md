@@ -9,5 +9,5 @@ The data stored will be used to recommend movies to users based on their prefere
 1. 
 
 
-> Tags!
-> `#Data` `#Data engineering` `#Web scrapper`
+> ### Tags :
+> `#Data` `#Data Engineering` `#Web scrapper`
